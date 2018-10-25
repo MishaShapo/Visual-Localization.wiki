@@ -1,0 +1,1 @@
+We can get the keypoints before anything is done with them inside ORBextractor.cc in the function ComputeKeyPointsOctTree. Pretty sure this works. Not 100% sure
